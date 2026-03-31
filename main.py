@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-print("State-wise AQI Analysis and Visualization System”)
+print("State wise AQI Analysis and Visualization System")
 # Data set
 aqi_data = {
     "Uttar Pradesh": [180, 170, 160, 140, 120, 100, 90, 95, 110, 140, 160, 175],
